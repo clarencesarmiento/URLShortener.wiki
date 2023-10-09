@@ -1,4 +1,4 @@
-## Shortened URL Records
+## My URLs
 In the `My URLs` Section, all the shortened URLs are temporarily stored and will be gone when exiting the Application.
 
 ![My URLs](https://github.com/clarencesarmiento/URLShortener/blob/d9febe6b1856acf2e4af2b6488a663d122b19f49/Images/SwiftShare%20MyURLs.png)
